@@ -1,0 +1,10 @@
+
+> client@0.1.0 build
+> react-scripts build
+
+Creating an optimized production build...
+Failed to compile.
+
+Module not found: Error: Can't resolve './styles/Settings.css' in 'C:\Users\talar\STUDENTTASKMANAGEMENT\client\src\student\pages'
+
+
